@@ -1,0 +1,1 @@
+ここに Teachable Machine の model.json / metadata.json / weights.bin* を置いてください。
